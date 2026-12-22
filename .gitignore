@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model files (Whisper cache, Piper voices, etc.)
+models/
+*.onnx
+*.onnx.json
+*.bin
+*.gguf
+*.safetensors
+
+# Debug output
+last_screenshot.png
+*.wav
