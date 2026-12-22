@@ -11,6 +11,11 @@ models/
 *.gguf
 *.safetensors
 
+# Personal: what you taught Sienna
+memory.json
+sienna.log
+
 # Debug output
 last_screenshot.png
+last_click.png
 *.wav

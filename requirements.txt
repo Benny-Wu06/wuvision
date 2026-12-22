@@ -14,9 +14,16 @@ numpy
 mss
 pillow
 
+# Mouse / keyboard control, and recording you for "watch what I'm doing"
+pyautogui
+pynput
+# Exact click targets from Windows' accessibility tree (uia.py)
+uiautomation
+
 # Talking to the local Ollama server
 ollama
 
 # Offline text-to-speech: Kokoro (natural neural voice), pyttsx3 as fallback
 kokoro-onnx
+
 pyttsx3
